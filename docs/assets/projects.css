@@ -1,0 +1,16 @@
+.project-section > h2 { margin-bottom: .65rem; }
+.project-section + .project-section { margin-top: var(--section-space); }
+.project-section > h2 + p { margin-bottom: 1.25rem; color: var(--muted); }
+.project-preview { grid-template-columns: minmax(0, 1fr); align-items: start; }
+.project-preview :is(h3, h4) { font-size: clamp(1.7rem, 3vw, 2.5rem); }
+.project-preview figure { width: 100%; max-width: 42rem; }
+.project-preview figure > a { display: block; }
+.project-preview figure img { width: 100%; border: 1px solid var(--line); }
+.project-preview figcaption { margin-top: .4rem; color: var(--muted); font-size: .875rem; }
+.project-preview .portrait-preview { max-width: 23rem; }
+.project-summary .detail-meta + p:not(.detail-meta) { margin-top: .9rem; }
+
+@media (min-width: 901px) {
+  .project-preview { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .project-preview .portrait-preview { justify-self: center; }
+}

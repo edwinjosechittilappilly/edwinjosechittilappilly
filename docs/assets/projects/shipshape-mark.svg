@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="-4 -4 140 140">
+  <title>ShipShape sail mark</title>
+  <defs>
+    <linearGradient id="road" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+  </defs>
+  <rect width="132" height="132" rx="30" fill="#0b1224" stroke="url(#road)" stroke-width="3"/>
+  <path d="M68 24 L68 90 L104 90 Z" fill="url(#road)"/>
+  <path d="M61 38 L61 90 L33 90 Z" fill="url(#road)" fill-opacity="0.7"/>
+  <path d="M24 98 L110 98 L97 114 L37 114 Z" fill="#34d399"/>
+  <circle cx="104" cy="32" r="13" fill="#0b1224" stroke="#34d399" stroke-width="3"/>
+  <path d="M98 32 L102.5 36.5 L110.5 27.5" fill="none" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

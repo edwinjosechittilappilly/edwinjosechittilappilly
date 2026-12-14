@@ -1,0 +1,17 @@
+{
+  "title": "ShipShape",
+  "subtitle": "C4 level 2: how the starter app serves requests and applies schema changes",
+  "nodes": [
+    { "id": "browser", "label": "Browser", "kind": "actor", "domain": "user", "col": 0, "row": 0 },
+    { "id": "frontend", "label": "Web frontend", "sublabel": "React · nginx", "domain": "compute", "col": 1, "row": 0 },
+    { "id": "backend", "label": "API backend", "sublabel": "FastAPI", "domain": "compute", "col": 2, "row": 0 },
+    { "id": "database", "label": "PostgreSQL", "sublabel": "App data", "kind": "data", "domain": "data", "col": 3, "row": 0 },
+    { "id": "migrate", "label": "Migration job", "sublabel": "Alembic · separate step", "domain": "management", "col": 3, "row": 1 }
+  ],
+  "edges": [
+    { "from": "browser", "to": "frontend", "label": "HTTPS" },
+    { "from": "frontend", "to": "backend", "label": "Proxy /api/" },
+    { "from": "backend", "to": "database", "label": "SQL" },
+    { "from": "migrate", "to": "database", "label": "Schema updates" }
+  ]
+}
