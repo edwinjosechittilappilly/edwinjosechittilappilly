@@ -88,7 +88,7 @@ img { display: block; max-width: 100%; height: auto; }
 .folio-lead { margin-top: 1.5rem; max-width: 24ch; font: 500 clamp(1.8rem, 3.3vw, 3rem)/1.3 var(--serif); letter-spacing: -.025em; text-wrap: balance; }
 .folio-summary { margin-top: .75rem; max-width: 47ch; color: var(--muted); }
 .folio-actions { margin-top: 1.35rem; }
-.evidence { --text: #f0f5f2; --muted: #c1d1c8; --accent: #b4e4cb; --line: #526b5e; color-scheme: dark; padding: clamp(1.15rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 3px; background: #20352c; color: var(--text); }
+.evidence { --text: #f0f5f2; --muted: #c1d1c8; --accent: #b4e4cb; --accent-ink: #13261d; --line: #526b5e; color-scheme: dark; padding: clamp(1.15rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 3px; background: #20352c; color: var(--text); }
 .evidence h2 { font-family: Manrope, system-ui, sans-serif; font-size: 1rem; font-weight: 750; letter-spacing: 0; color: var(--accent); }
 .evidence-item { margin-top: 1.1rem; }
 .evidence-item + .evidence-item { border-top: 1px solid var(--line); padding-top: 1.15rem; }
@@ -181,7 +181,7 @@ img { display: block; max-width: 100%; height: auto; }
   .print-page, .inner-page { padding: 0; }
   h2, h3 { break-after: avoid; }
   a { overflow-wrap: anywhere; }
-  .evidence { color-scheme: light; --text: #111; --muted: #444; --accent: #174d3e; --line: #bbb; background: #fff; }
+  .evidence { color-scheme: light; --text: #111; --muted: #444; --accent: #174d3e; --accent-ink: inherit; --line: #bbb; background: #fff; }
   .print-page h1 { font-size: 3rem; }
   .print-page section { margin-top: 1.25rem; }
   .print-page article { break-inside: avoid; }
