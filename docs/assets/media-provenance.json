@@ -4,6 +4,356 @@
   "usage_notice": "Public project previews identify the referenced open-source projects; they do not imply endorsement or sole authorship. Repository licenses are retained with each project.",
   "images": [
     {
+      "path": "assets/projects/shipshape-banner.svg",
+      "kind": "public_project_brand_artwork",
+      "description": "ShipShape's official repository banner.",
+      "repository": "https://github.com/edwinjosechittilappilly/shipshape-stack",
+      "commit": "bdadb4e5ce91e08210310ea68b25385566149108",
+      "source_path": "docs/assets/banner.svg",
+      "source_blob_sha": "469dde39bac1fc845e6b39c094fa808fa4632fd1",
+      "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/shipshape-stack/bdadb4e5ce91e08210310ea68b25385566149108/docs/assets/banner.svg",
+      "source_sha256": "80db200f90b22a79ca25f41af9fe0748e0207c7c80f6ae7df05f8df250474336",
+      "source_bytes": 7323,
+      "license": "Apache-2.0",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/shipshape-stack/bdadb4e5ce91e08210310ea68b25385566149108/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "path": "assets/licenses/shipshape-LICENSE.txt"
+      },
+      "transform": null,
+      "width": 1280,
+      "height": 640,
+      "bytes": 7323,
+      "sha256": "80db200f90b22a79ca25f41af9fe0748e0207c7c80f6ae7df05f8df250474336"
+    },
+    {
+      "path": "diagrams/shipshape-architecture.svg",
+      "kind": "public_project_diagram",
+      "description": "C4 container view adapted from ShipShape's runtime architecture notes.",
+      "repository": "https://github.com/edwinjosechittilappilly/shipshape-stack",
+      "commit": "bdadb4e5ce91e08210310ea68b25385566149108",
+      "source_path": "docs/architecture.md",
+      "source_blob_sha": "0f435727e455329c462bae77ca46005cd0276df2",
+      "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/shipshape-stack/bdadb4e5ce91e08210310ea68b25385566149108/docs/architecture.md",
+      "source_sha256": "af95da01856fc4180691c940cb6c4316667987caaa97dfae0ea60bb3d809d7c0",
+      "source_bytes": 6600,
+      "license": "Apache-2.0",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/shipshape-stack/bdadb4e5ce91e08210310ea68b25385566149108/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "path": "assets/licenses/shipshape-LICENSE.txt"
+      },
+      "transform": { "tool": "arch-diagram", "theme": "ibm", "spec": "diagrams/shipshape-architecture.json", "editable_diagram": "diagrams/shipshape-architecture.drawio" },
+      "width": 1408,
+      "height": 328,
+      "bytes": 5252,
+      "sha256": "2ef1899abb0c23e1662bf2fb77921f499acaf301e7fc5bb130cab3c989cb47db"
+    },
+    {
+      "path": "diagrams/slipway-architecture.svg",
+      "kind": "public_project_diagram",
+      "description": "Slipway's official C4 container diagram for its agent setup and pinned updates.",
+      "repository": "https://github.com/edwinjosechittilappilly/slipway",
+      "commit": "15b03a54c141bf94fde314b4f2e74cdcc7f82727",
+      "source_path": "docs/diagrams/architecture.svg",
+      "source_blob_sha": "9a24e54be759ae9c079acb98410822f7478abf91",
+      "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/slipway/15b03a54c141bf94fde314b4f2e74cdcc7f82727/docs/diagrams/architecture.svg",
+      "source_sha256": "3afc8cd5f1d192267ac8038acc33453031087854661254ff886f15d2c095a310",
+      "source_bytes": 9815,
+      "license": "Apache-2.0",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/slipway/15b03a54c141bf94fde314b4f2e74cdcc7f82727/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "path": "assets/licenses/slipway-LICENSE.txt"
+      },
+      "transform": null,
+      "width": 1464,
+      "height": 672,
+      "bytes": 9815,
+      "sha256": "3afc8cd5f1d192267ac8038acc33453031087854661254ff886f15d2c095a310"
+    },
+    {
+      "path": "assets/projects/shipshape-mark.svg",
+      "kind": "public_project_brand_artwork",
+      "description": "ShipShape's sail-and-check mark, isolated from its repository banner.",
+      "repository": "https://github.com/edwinjosechittilappilly/shipshape-stack",
+      "commit": "bdadb4e5ce91e08210310ea68b25385566149108",
+      "source_path": "docs/assets/banner.svg",
+      "source_blob_sha": "469dde39bac1fc845e6b39c094fa808fa4632fd1",
+      "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/shipshape-stack/bdadb4e5ce91e08210310ea68b25385566149108/docs/assets/banner.svg",
+      "source_sha256": "80db200f90b22a79ca25f41af9fe0748e0207c7c80f6ae7df05f8df250474336",
+      "source_bytes": 7323,
+      "license": "Apache-2.0",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/shipshape-stack/bdadb4e5ce91e08210310ea68b25385566149108/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "path": "assets/licenses/shipshape-LICENSE.txt"
+      },
+      "transform": "Extracted the original mark vectors and gradient into a square SVG.",
+      "width": 140,
+      "height": 140,
+      "bytes": 817,
+      "sha256": "6c1e22e6d986ca063e7633727a29f825e747236c1cdbe641edd2e40d145c0a76"
+    },
+    {
+      "path": "assets/projects/slipway-mark.png",
+      "kind": "public_project_brand_artwork",
+      "description": "Initial of the original Slipway wordmark, used as a compact badge.",
+      "repository": "https://github.com/edwinjosechittilappilly/slipway",
+      "commit": "15b03a54c141bf94fde314b4f2e74cdcc7f82727",
+      "source_path": "docs/assets/banner.svg",
+      "source_blob_sha": "ea44816e59e7d2f090700f333152ed3282d5ae12",
+      "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/slipway/15b03a54c141bf94fde314b4f2e74cdcc7f82727/docs/assets/banner.svg",
+      "source_sha256": "b8851b33b96b38d8ec8fe741c01fcd38c550a25fedff495c755020a6a8f7acfa",
+      "source_bytes": 21663,
+      "license": "Apache-2.0",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/slipway/15b03a54c141bf94fde314b4f2e74cdcc7f82727/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "path": "assets/licenses/slipway-LICENSE.txt"
+      },
+      "transform": "Rendered the first letter of the original Young Serif wordmark on the banner's navy background.",
+      "width": 128,
+      "height": 128,
+      "bytes": 4242,
+      "sha256": "998a120261952fa6857f80167ea38cfcc9712d88511ace1e3841b30f2609afdb"
+    },
+    {
+      "path": "assets/projects/ownmode-web.webp",
+      "kind": "public_project_preview",
+      "description": "OwnMode Web connects through the browser relay and summarizes sample text with a local model.",
+      "repository": "https://github.com/edwinjosechittilappilly/ownmode-web",
+      "commit": "c1c35cff1de24a7b9f5e0a47103f136c402ddcea",
+      "source_path": "docs/assets/screenshot.png",
+      "source_blob_sha": "579ae5fef5812675af641ab050b74803018879eb",
+      "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/ownmode-web/c1c35cff1de24a7b9f5e0a47103f136c402ddcea/docs/assets/screenshot.png",
+      "source_sha256": "7094625eed86dadaa172f770ed90dd278e123d3e8518914866ff046d5f96e733",
+      "source_bytes": 149338,
+      "source_dimensions": { "width": 1265, "height": 1387 },
+      "license": "Apache-2.0",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/ownmode-web/c1c35cff1de24a7b9f5e0a47103f136c402ddcea/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "path": "assets/licenses/ownmode-LICENSE.txt"
+      },
+      "transform": { "tool": "cwebp", "quality": 86, "resize_width": 1000 },
+      "width": 1000,
+      "height": 1097,
+      "bytes": 44620,
+      "sha256": "5d4e45d379e7259d180ab82cd0b5323acff65ff2ba24b792483cfd7b9d98a3a3",
+      "retrieved_on": "2026-12-14"
+    },
+    {
+      "path": "assets/projects/quoptuna-mark.png",
+      "kind": "public_project_brand_artwork",
+      "description": "Quoptuna Q mark.",
+      "repository": "https://github.com/Qentora/quoptuna",
+      "commit": "2d57446aac0af3ab7689af47000a168c76162bb1",
+      "source_path": "assets/branding/logo-mark.png",
+      "source_blob_sha": "d52c1eacf9914fd6f96b18f046931ebb49951f5d",
+      "source_url": "https://raw.githubusercontent.com/Qentora/quoptuna/2d57446aac0af3ab7689af47000a168c76162bb1/assets/branding/logo-mark.png",
+      "source_sha256": "1117b5e08e59e59bcd64fa8aacb9558b34127d64722f14778a5e63f8e4c0364c",
+      "source_bytes": 176194,
+      "source_dimensions": {
+        "width": 353,
+        "height": 353
+      },
+      "license": "Apache-2.0",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/Qentora/quoptuna/2d57446aac0af3ab7689af47000a168c76162bb1/LICENSE",
+        "sha256": "430aacd2f19d3531100114549318e187cbbadbb698bc835d3f4fee6ac046b453",
+        "path": "assets/licenses/quoptuna-LICENSE.txt"
+      },
+      "transform": null,
+      "width": 353,
+      "height": 353,
+      "bytes": 176194,
+      "sha256": "1117b5e08e59e59bcd64fa8aacb9558b34127d64722f14778a5e63f8e4c0364c",
+      "retrieved_on": "2026-12-14"
+    },
+    {
+      "path": "assets/projects/openrag-mark.svg",
+      "kind": "public_project_brand_artwork",
+      "description": "OpenRAG dog mark.",
+      "repository": "https://github.com/langflow-ai/openrag",
+      "commit": "8302cfb39268b12fae0a583f6d63eb72ff1a3a8f",
+      "source_path": "docs/static/img/openrag-logo-dog.svg",
+      "source_blob_sha": "1281fc0693041c59b0dc3868a60bb4ee4c2529f3",
+      "source_url": "https://raw.githubusercontent.com/langflow-ai/openrag/8302cfb39268b12fae0a583f6d63eb72ff1a3a8f/docs/static/img/openrag-logo-dog.svg",
+      "source_sha256": "146d116fe1eb2ba61642c235c2d74d1d243b43cb103fb4864006bc69751e38b1",
+      "source_bytes": 5843,
+      "source_dimensions": {
+        "width": 200,
+        "height": 164
+      },
+      "license": "Apache-2.0",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/langflow-ai/openrag/8302cfb39268b12fae0a583f6d63eb72ff1a3a8f/LICENSE",
+        "sha256": "8d67273d7914c448a75fad189feff38ec63d8bce2fcf64126f47e2e777633a48",
+        "path": "assets/licenses/openrag-LICENSE.txt"
+      },
+      "transform": null,
+      "width": 200,
+      "height": 164,
+      "bytes": 5843,
+      "sha256": "146d116fe1eb2ba61642c235c2d74d1d243b43cb103fb4864006bc69751e38b1",
+      "source_viewBox": "0 0 200 164",
+      "retrieved_on": "2026-12-14"
+    },
+    {
+      "path": "assets/projects/langflow-mark.svg",
+      "kind": "public_project_brand_artwork",
+      "description": "Langflow black icon.",
+      "repository": "https://github.com/langflow-ai/langflow",
+      "commit": "cd11f71272941a78ba40f7139026988d90a47eaf",
+      "source_path": "docs/static/img/langflow-icon-black-transparent.svg",
+      "source_blob_sha": "1c7b36c4dd6761b408afbc8d0e7b4c7cb1ecff4e",
+      "source_url": "https://raw.githubusercontent.com/langflow-ai/langflow/cd11f71272941a78ba40f7139026988d90a47eaf/docs/static/img/langflow-icon-black-transparent.svg",
+      "source_sha256": "24d57d2b8e158974f32d26423296561d96c25595ab46c45f0a12880af31e11fe",
+      "source_bytes": 1857,
+      "source_dimensions": {
+        "width": 470,
+        "height": 470
+      },
+      "license": "MIT",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/langflow-ai/langflow/cd11f71272941a78ba40f7139026988d90a47eaf/LICENSE",
+        "sha256": "48d4a7496209a9e1f2f549384251b69319360c3a38127cf513473590be383359",
+        "path": "assets/licenses/langflow-LICENSE.txt"
+      },
+      "transform": null,
+      "width": 470,
+      "height": 470,
+      "bytes": 1857,
+      "sha256": "24d57d2b8e158974f32d26423296561d96c25595ab46c45f0a12880af31e11fe",
+      "source_viewBox": "0 0 470 470",
+      "retrieved_on": "2026-12-14"
+    },
+    {
+      "path": "assets/projects/ownmode-icon.png",
+      "kind": "public_project_brand_artwork",
+      "description": "OwnMode app icon.",
+      "repository": "https://github.com/edwinjosechittilappilly/ownmode",
+      "commit": "2d46bb2cef9e6da531b8000a70ad59343123a767",
+      "source_path": "docs/assets/icon-256.png",
+      "source_blob_sha": "ddf143b3de112e4f1f7cbe522326009ab41c8631",
+      "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/ownmode/2d46bb2cef9e6da531b8000a70ad59343123a767/docs/assets/icon-256.png",
+      "source_sha256": "fe4305d8cf329ebc302b968c515e7cebd664e43f6f6502f5c0305a8852643c0e",
+      "source_bytes": 7824,
+      "source_dimensions": {
+        "width": 256,
+        "height": 256
+      },
+      "license": "Apache-2.0",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/ownmode/2d46bb2cef9e6da531b8000a70ad59343123a767/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "path": "assets/licenses/ownmode-LICENSE.txt"
+      },
+      "transform": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 7824,
+      "sha256": "fe4305d8cf329ebc302b968c515e7cebd664e43f6f6502f5c0305a8852643c0e",
+      "alternate_source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/ownmode-browser/784ff3dbcab9f41eaec918339492e282b0cb3a98/docs/assets/icon-256.png",
+      "retrieved_on": "2026-12-14"
+    },
+    {
+      "path": "assets/projects/harnessapi-mark.png",
+      "kind": "public_project_brand_artwork",
+      "description": "HarnessAPI favicon.",
+      "repository": "https://github.com/edwinjosechittilappilly/harnessapi",
+      "commit": "5dbee8dfcda435205613b9614c82efab95d77657",
+      "source_path": "assets/favicon.png",
+      "source_blob_sha": "d30abf598877fc5acc6dc81fc18aec22db58df7c",
+      "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/harnessapi/5dbee8dfcda435205613b9614c82efab95d77657/assets/favicon.png",
+      "source_sha256": "56c44aeb5a72d62892681a8068978ff22aa702408e71e2a0234dd9a424a71e3f",
+      "source_bytes": 22440,
+      "source_dimensions": {
+        "width": 139,
+        "height": 146
+      },
+      "license": "MIT",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/harnessapi/5dbee8dfcda435205613b9614c82efab95d77657/LICENSE",
+        "sha256": "d07f4c970595189bd477231b2b0b80d69b5bc21d75b02f0cab55a2acab326614",
+        "path": "assets/licenses/harnessapi-LICENSE.txt"
+      },
+      "transform": null,
+      "width": 139,
+      "height": 146,
+      "bytes": 22440,
+      "sha256": "56c44aeb5a72d62892681a8068978ff22aa702408e71e2a0234dd9a424a71e3f",
+      "retrieved_on": "2026-12-14"
+    },
+    {
+      "path": "assets/projects/systems-of-models-lifecycle.svg",
+      "kind": "public_project_diagram",
+      "description": "Runtime compile lifecycle from mining agent traces to serving and auditing.",
+      "repository": "https://github.com/edwinjosechittilappilly/systems-of-models",
+      "commit": "48bf1091cdce47b93b97aea4f648b01983b274e6",
+      "source_path": "docs/assets/compile-lifecycle.svg",
+      "source_blob_sha": "e05af522572aac21aa93fe19f372f77385707813",
+      "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/systems-of-models/48bf1091cdce47b93b97aea4f648b01983b274e6/docs/assets/compile-lifecycle.svg",
+      "source_sha256": "a5b20f955317071a0a6bc8092b9f1d46bc06f5aaecc8afe0fcb4aab85a8ed170",
+      "source_bytes": 3856,
+      "source_dimensions": {
+        "width": 1200,
+        "height": 300
+      },
+      "license": "MIT",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/systems-of-models/48bf1091cdce47b93b97aea4f648b01983b274e6/LICENSE",
+        "sha256": "d07f4c970595189bd477231b2b0b80d69b5bc21d75b02f0cab55a2acab326614",
+        "path": "assets/licenses/systems-of-models-LICENSE.txt"
+      },
+      "transform": null,
+      "width": 1200,
+      "height": 300,
+      "bytes": 3856,
+      "sha256": "a5b20f955317071a0a6bc8092b9f1d46bc06f5aaecc8afe0fcb4aab85a8ed170",
+      "source_viewBox": "0 0 1200 300",
+      "retrieved_on": "2026-12-14"
+    },
+    {
+      "path": "assets/projects/pqc-score-architecture.svg",
+      "kind": "public_project_diagram",
+      "description": "pqc-score architecture: inputs, assessment engine, reports, and remediation.",
+      "repository": "https://github.com/edwinjosechittilappilly/pqc-score",
+      "commit": "ed6521f728eca0af8503c3130812f9714e693356",
+      "source_path": "docs/assets/readme/architecture.svg",
+      "source_blob_sha": "5a2cc8b178dc782f9879b4580080174a5a51fcfa",
+      "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/pqc-score/ed6521f728eca0af8503c3130812f9714e693356/docs/assets/readme/architecture.svg",
+      "source_sha256": "f769135d9bdf580c85d8d75e3eac3156946519d4c257ff5a9b05669a7c42a0ac",
+      "source_bytes": 24100,
+      "source_dimensions": {
+        "width": 1400,
+        "height": 860
+      },
+      "license": "Apache-2.0",
+      "license_file": {
+        "source_url": "https://raw.githubusercontent.com/edwinjosechittilappilly/pqc-score/ed6521f728eca0af8503c3130812f9714e693356/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "path": "assets/licenses/pqc-score-LICENSE.txt"
+      },
+      "transform": null,
+      "width": 1400,
+      "height": 860,
+      "bytes": 24100,
+      "sha256": "f769135d9bdf580c85d8d75e3eac3156946519d4c257ff5a9b05669a7c42a0ac",
+      "source_viewBox": "0 0 1400 860",
+      "retrieved_on": "2026-12-14"
+    },
+    {
+      "path": "assets/edwin-jose.webp",
+      "kind": "public_profile_portrait",
+      "description": "Edwin Jose’s public GitHub profile photo, reused from the portfolio mockups.",
+      "source_url": "https://avatars.githubusercontent.com/u/15969583?s=640&v=4",
+      "source_sha256": "08f14071bbbccd3410557cb6e32501dd19786c5eb77e8e15dda0b3d8116f3edf",
+      "transform": { "tool": "cwebp", "quality": 86, "resize_width": 256, "resize_height": 256 },
+      "sha256": "e8f5a26ba461947bf867f1bd9685ea270ad0d5cf4ce00fb9147de5f3de6c4976"
+    },
+    {
       "path": "assets/projects/openrag.webp",
       "kind": "public_project_preview",
       "description": "Official public OpenRAG documentation screenshot: dark chat interface answering How is OpenRAG built? with a completed document-search tool call.",
@@ -101,6 +451,15 @@
     }
   ],
   "fonts": [
+    {
+      "path": "assets/fonts/newsreader-latin.woff2",
+      "family": "Newsreader",
+      "style": "normal",
+      "variable_weight_range": [400, 600],
+      "source_url": "https://fonts.gstatic.com/s/newsreader/v26/cY9AfjOCX1hbuyalUrK4397yjA.woff2",
+      "license": "OFL-1.1",
+      "license_path": "assets/fonts/Newsreader-OFL.txt"
+    },
     {
       "path": "assets/fonts/Manrope.ttf",
       "family": "Manrope",

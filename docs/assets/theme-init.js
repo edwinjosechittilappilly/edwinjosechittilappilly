@@ -4,54 +4,44 @@
   const preferenceKey = 'edwin-jose-portfolio-theme';
   const root = document.documentElement;
   const themeColor = document.querySelector('meta[name="theme-color"]');
-  let currentTheme = 'dark';
-  let controls = [];
+  const systemDark = matchMedia('(prefers-color-scheme: dark)');
+  let preference;
+  let control;
 
   try {
-    if (localStorage.getItem(preferenceKey) === 'light') currentTheme = 'light';
+    preference = localStorage.getItem(preferenceKey);
   } catch {
-    // The switch still works for this page when browser storage is unavailable.
+    // The in-page choice still works when storage is unavailable.
   }
 
-  function applyTheme(theme) {
-    currentTheme = theme === 'light' ? 'light' : 'dark';
-    root.dataset.theme = currentTheme;
-    if (themeColor) themeColor.content = currentTheme === 'light' ? '#F4F7FA' : '#0C1015';
-
-    const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
-    for (const control of controls) {
-      control.setAttribute('aria-pressed', String(currentTheme === 'light'));
-      control.setAttribute('aria-label', `Switch to ${nextTheme} theme`);
-      control.querySelector('[data-theme-label]').textContent = `${nextTheme === 'light' ? 'Light' : 'Dark'} theme`;
-    }
+  function applyTheme() {
+    const dark = preference === 'dark' || (preference !== 'light' && systemDark.matches);
+    root.dataset.theme = dark ? 'dark' : 'light';
+    themeColor.content = dark ? '#131a18' : '#f3f5f4';
+    control?.setAttribute('aria-pressed', String(dark));
   }
 
-  // Runs before the stylesheet to restore a saved choice without a dark flash.
-  applyTheme(currentTheme);
+  applyTheme();
 
-  function bindControls() {
-    controls = Array.from(document.querySelectorAll('[data-theme-toggle]'));
-    for (const control of controls) {
-      control.hidden = false;
-      control.addEventListener('click', () => {
-        applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
-        try {
-          localStorage.setItem(preferenceKey, currentTheme);
-        } catch {
-          // Do not block the current-page preference if persistence is denied.
-        }
-      });
-    }
-    applyTheme(currentTheme);
-  }
+  document.addEventListener('DOMContentLoaded', () => {
+    control = document.querySelector('[data-theme-toggle]');
+    applyTheme();
+    control.hidden = false;
+    control.addEventListener('click', () => {
+      preference = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      applyTheme();
+      try {
+        localStorage.setItem(preferenceKey, preference);
+      } catch {
+        // Keep the choice for the current page.
+      }
+    });
+  }, { once: true });
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', bindControls, { once: true });
-  } else {
-    bindControls();
-  }
-
+  systemDark.addEventListener('change', applyTheme);
   window.addEventListener('storage', (event) => {
-    if (event.key === preferenceKey || event.key === null) applyTheme(event.newValue);
+    if (event.key !== preferenceKey && event.key !== null) return;
+    preference = event.newValue;
+    applyTheme();
   });
 })();

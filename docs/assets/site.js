@@ -18,6 +18,7 @@
       toggle.setAttribute('aria-expanded', String(open));
       toggle.textContent = open ? 'Close' : 'Menu';
       navigation.classList.toggle('is-open', open);
+      if (open) navigation.querySelector('a').focus();
     });
     navigation.addEventListener('click', (event) => {
       if (event.target.closest('a')) closeMenu();
@@ -34,15 +35,4 @@
     printButton.hidden = false;
     printButton.addEventListener('click', () => window.print());
   }
-
-  // Preserve the reader's disclosure choices after printing the full page.
-  let disclosuresToRestore = [];
-  window.addEventListener('beforeprint', () => {
-    disclosuresToRestore = Array.from(document.querySelectorAll('details:not([open])'));
-    disclosuresToRestore.forEach((details) => { details.open = true; });
-  });
-  window.addEventListener('afterprint', () => {
-    disclosuresToRestore.forEach((details) => { details.open = false; });
-    disclosuresToRestore = [];
-  });
 })();
